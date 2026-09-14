@@ -24,6 +24,7 @@
     "socket.io": ">=2.4.0"
   },
   "overrides": {
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.0.5",
+    "qs": "^6.16.0"
   }
 }
